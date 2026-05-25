@@ -1,185 +1,158 @@
-<!-- ==================== HEADER ==================== -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,25:0F172A,50:1E293B,75:312E81,100:06B6D4&text=CHETAN%20NIKUM&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35"/>
-
-<h3 align="center">
-Full Stack Developer • Problem Solver • Building Modern Web Experiences
-</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=245&color=0:0D1117,70:0D1117,100:38BDF8&text=CHETAN%20NIKUM&fontSize=46&fontColor=C9D1D9&animation=fadeIn&fontAlignY=34&desc=Full%20Stack%20Developer%20-%20Problem%20Solver&descAlignY=55&descSize=17&descColor=38BDF8" alt="Chetan Nikum" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Building+Scalable+Web+Applications;DSA+Enthusiast+%7C+Problem+Solver;Exploring+Modern+Web+Technologies;Always+Learning+Something+New" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&lines=Building+Modern+Web+Applications;Full+Stack+Development;DSA+and+Web+Technologies" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=chetan-nikum&label=Profile%20Views&color=0ea5e9&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=chetan-nikum&label=Profile%20Views&color=0891b2&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/chetan-nikum">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0D1117" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/chetannikum99/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" />
+  </a>
 </p>
 
----
+<br>
 
-# 💫 About Me
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=ABOUT%20ME&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="About Me" />
 
-- 🎓 Computer Science Engineering Student  
-- 💻 Passionate about Full Stack Development & Modern Web Technologies  
-- ⚡ Love building clean, scalable, and interactive web applications  
-- 🧠 Strong interest in DSA & problem solving  
-- 🚀 Exploring advanced backend architecture and modern development workflows  
-- 🌱 Consistently learning and improving through projects & coding practice  
+<br>
 
----
+- Computer Science Engineering Student
+- Interested in Full Stack Development
+- Building modern web applications
+- Improving problem-solving and DSA skills
 
-# ⚒️ Tech Stack
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=TECH%20STACK&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Tech Stack" />
+
+<br>
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,express,mongodb,postgres,java,cpp,python,c,git,github,linux,vscode" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,mongodb,postgres,java,cpp,python,git,github,vscode&theme=dark" alt="Tech stack" />
 </p>
 
----
+<br>
 
-# 🚀 Featured Projects
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=PROJECTS&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Projects" />
 
-## 🎬 PirateX
+<br>
 
-> A modern movie streaming platform with a sleek UI inspired by premium OTT platforms.
+<table>
+  <tr>
+    <td width="50%">
+      <h3 align="center">PirateX</h3>
+      <p align="center">Movie streaming platform inspired by modern OTT platforms.</p>
+      <p align="center"><b>Tech:</b> HTML, CSS, JavaScript</p>
+      <p align="center">
+        <a href="https://github.com/chetan-nikum/PirateX">
+          <img src="https://img.shields.io/badge/Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="PirateX Repository" />
+        </a>
+      </p>
+    </td>
+    <td width="50%">
+      <h3 align="center">GYMNASIUM</h3>
+      <p align="center">Fitness-focused web platform with responsive UI.</p>
+      <p align="center"><b>Tech:</b> HTML, CSS, JavaScript, Node.js</p>
+      <p align="center">
+        <a href="https://github.com/chetan-nikum/GYMNASIUM">
+          <img src="https://img.shields.io/badge/Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8&labelColor=0D1117" alt="GYMNASIUM Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
-### ✨ Features
-- Dynamic movie browsing
-- Modern responsive UI
-- Interactive hover effects
-- TMDB-powered movie content
-- Smooth user experience
+<br>
 
-### 🛠️ Tech Used
-`HTML` `CSS` `JavaScript` `API Integration`
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=CODING%20PROFILES&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Coding Profiles" />
 
-🔗 Repository:
-[PirateX](https://github.com/chetan-nikum/PirateX)
-
----
-
-## 🏋️ GYMNASIUM
-
-> A fitness-focused web platform designed to provide a modern and engaging gym experience.
-
-### ✨ Features
-- Responsive modern design
-- Interactive sections
-- Clean UI/UX
-- Optimized layout structure
-
-### 🛠️ Tech Used
-`HTML` `CSS` `JavaScript` `Node.js`
-
-🔗 Repository:
-[GYMNASIUM](https://github.com/chetan-nikum/GYMNASIUM)
-
----
-
-# 🏆 Coding Profiles
+<br>
 
 <p align="center">
-
-<a href="https://leetcode.com/u/chetan_nikum/">
-  <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
-
-<a href="https://www.hackerrank.com/profile/chetan__nikum">
-  <img src="https://img.shields.io/badge/HackerRank-Profile-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
+  <a href="https://leetcode.com/u/chetan_nikum/">
+    <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=F59E0B&labelColor=0D1117" alt="LeetCode" />
+  </a>
+  <a href="https://www.hackerrank.com/profile/chetan__nikum">
+    <img src="https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=2EC866&labelColor=0D1117" alt="HackerRank" />
+  </a>
 </p>
 
----
+<br>
 
-# 📊 GitHub Analytics
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=GITHUB%20STATS&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="GitHub Stats" />
 
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chetan-nikum&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chetan-nikum&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
+<br>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=chetan-nikum&theme=tokyonight&hide_border=true&background=0D1117"/>
-</p>
-
----
-
-# 📊 Development Breakdown
-
-<p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chetan-nikum&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chetan-nikum&theme=tokyonight"/>
-
+  <a href="https://github.com/chetan-nikum">
+    <img width="100%" src="https://readme-stats-github.pages.dev/api?username=chetan-nikum&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=22D3EE&cache_seconds=21600" alt="Chetan Nikum GitHub stats" />
+  </a>
 </p>
 
 <p align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chetan-nikum&theme=tokyonight"/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chetan-nikum&theme=tokyonight&utcOffset=5.5"/>
-
+  <img width="100%" src="https://streak-stats.demolab.com?user=chetan-nikum&background=0D1117&border=0D1117&stroke=38BDF8&ring=22D3EE&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=38BDF8&sideLabels=38BDF8&dates=94A3B8&hide_border=true" alt="Chetan Nikum GitHub streak" />
 </p>
 
----
+<br>
 
-# 🐍 Contribution Snake
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=TOP%20LANGUAGES&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Top Languages" />
+
+<br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+  <a href="https://github.com/chetan-nikum">
+    <img width="100%" src="https://readme-stats-github.pages.dev/api/top-langs?username=chetan-nikum&layout=donut&theme=github_dark&hide_border=true&langs_count=5&card_width=900&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Chetan Nikum top languages" />
+  </a>
 </p>
 
----
+<br>
 
-# 🏅 Certifications
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=CONTRIBUTION%20SNAKE&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Contribution Snake" />
 
-- 🏆 Oracle AI Foundations Certification  
-- 🏆 Infosys Springboard Certifications  
-
----
-
-# 🧠 Achievements
-
-- ✅ Built and deployed multiple full stack projects  
-- ✅ Strong understanding of DSA fundamentals  
-- ✅ Active coding practice on LeetCode & HackerRank  
-- ✅ Hands-on experience with APIs & responsive UI development  
-
----
-
-# 🌐 Connect With Me
+<br>
 
 <p align="center">
-
-<a href="https://www.linkedin.com/in/chetannikum99/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/chetan-nikum">
-  <img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
 
----
+<br>
 
-# ✨ Developer Quote
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=CERTIFICATIONS&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Certifications" />
+
+<br>
+
+- Oracle AI Foundations Certification
+- Infosys Springboard Certifications
+
+<br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=CONNECT&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Connect" />
+
+<br>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+  <a href="https://www.linkedin.com/in/chetannikum99/">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8&labelColor=0D1117" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/chetan-nikum">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0D1117" alt="GitHub" />
+  </a>
 </p>
 
----
+<br>
+<br>
 
-<!-- ==================== FOOTER ==================== -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=44&color=0:0D1117,100:075985&text=QUOTE%20OF%20THE%20DAY&fontSize=18&fontColor=F8FAFC&fontAlignY=55" alt="Quote" />
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:06B6D4,35:312E81,70:0F172A,100:020617"/>
+<br>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark&quoteColor=C9D1D9&authorColor=38BDF8&symbolColor=38BDF8&backgroundColor=0D1117" alt="Daily quote" />
+</p>
+
+<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=155&section=footer&color=0:22D3EE,30:0EA5E9,65:0D1117,100:010409" alt="Footer wave" />
